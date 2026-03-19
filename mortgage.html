@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage Calculator</title>
+    <link rel="stylesheet" href="mortgage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h2>Mortage Calculator</h2> <span class="All">Clear All</span>
+    </div> 
+
+    <form>
+        <div class="Amount">
+            <label>Mortage Amount</label>
+            <div class="input-cover1">
+                <span class="eruo">£</span><span class="mortgageamount">300,000</span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="Amount">
+                <label>Mortage Term</label><br>
+                <div class="termrate">
+                    <span class="numbers">25</span> <span class="years">years</span>
+                </div>
+            </div>
+
+            <div class="Amount">
+                <label>Interest Rate</label><br>
+                <div class="termrate">
+                    <span class="numbers">5.25</span> <span class="percent">%</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="Amount">
+            <span>Mortage Type</span>
+
+                <div class="radio-card-container">
+                 <div class="Repayment card">
+                    <input class="Payment" type="radio" id="repayment" name="payment-type" checked>
+                 <label for="repayment" class="radio-card">
+                 <span class="radio-circle y"></span>
+                 <span class="radio-text">Repayment</span>
+                 </label>
+                 </div>
+
+                <div class="card">
+                    <input type="radio" id="interest-only" name="payment-type" checked>
+                <label for="interest-only" class="radio-card">
+                <span class="radio-circle"></span>
+                <span class="radio-text">Interest Only</span>
+                </div>
+
+                <button><i class="fa-solid fa-calculator"></i>Calculate Repayment</button>
+  </label>
+                </div>
+</div>
+</div>
+</form>
+
+<!-- Your Results -->
+ <div>
+    <div class="Results-Container">
+        <h3>Your results</h3>
+        <span class="message">
+            Your results are shown below based on the information you provided. To adjust the results, edit the form and click "calculate repayment" again.
+        </span>
+        <div class="sub-container">
+            <span class="message">Your monthly repayments</span>
+            <div class="money">£1,797.75</div>
+
+             <div class="end-container"> 
+            <span class="message">Totally you'll repay over the term</span>
+            <span class="last-money">£539,325.94</span>
+        </div> 
+        </div>
+        
+    </div>
+ </div>
+    
+
+   
+</body>
+</html>
